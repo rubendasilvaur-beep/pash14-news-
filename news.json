@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "YEKINDAR é o 19.º melhor jogador de 2026",
+      "summary": "O primeiro nome da FURIA no top 20 da HLTV é o YEKINDAR, que surge no 19.º posto. É a terceira vez que o letão entra na lista, que continua a ser revelada um jogador por dia até à gala de 9 de janeiro.",
+      "source": "pley.gg",
+      "url": "https://pley.gg/cs2/hltv-top-20-players-of-2026-every-name-as-it-is-revealed/"
+    },
     {
       "date": "2026-12-22",
       "title": "Ninguém jogou tantos mapas em 2026",
@@ -51,6 +58,13 @@
       "url": "https://www.pichauarena.com.br/noticias/furia-raking-valve/"
     },
     {
+      "date": "2026-12-15",
+      "title": "Dois recordes para o FalleN em Singapura",
+      "summary": "O capitão passou a ser o jogador com mais clutches ganhos em Majors, 67, e ficou com o maior intervalo de sempre entre dois títulos de Major: 3808 dias desde Colónia 2016. Aos 35 anos, adiou a reforma e conta jogar em 2027.",
+      "source": "BeckerXP",
+      "url": "https://www.beckerxp.com.br/2026/12/furia-fecha-2026-como-n-1-do-mundo-e.html"
+    },
+    {
       "date": "2026-12-14",
       "title": "26 pistolas em 32: a arma secreta do Major",
       "summary": "A FURIA ganhou 81% das rondas de pistola em Singapura, incluindo 7 de 8 na final. O FalleN dá o mérito ao treinador sidde, que é quem decide essas rondas há meses.",
@@ -70,20 +84,6 @@
       "summary": "Na primeira atualização depois do Major, a FURIA segurou o 1.º lugar do ranking mundial da HLTV com os 1000 pontos possíveis. Seguem-se MOUZ, Spirit, Vitality e NAVI.",
       "source": "Metaratings",
       "url": "https://cybersport.metaratings.ru/news/falcons-vyletela-iz-top-10-hltv-a-g2-podnyalas-na-shestoe-mesto-680912/"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "A FURIA é campeã do Major de Singapura",
-      "summary": "Vitória por 3-1 sobre a NAVI na final, sem nenhuma derrota em todo o torneio. É o primeiro Major da história da organização, e o prémio foi de 500 mil dólares.",
-      "source": "Strafe",
-      "url": "https://www.strafe.com/news/read/furia-defeat-navi-to-win-the-pgl-major-singapore-2026/"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "molodoy é o MVP do Major",
-      "summary": "O AWPer de 21 anos foi eleito MVP pela HLTV, com um rating médio de 1.44 em 16 mapas, um dos valores mais altos de sempre para um MVP de Major.",
-      "source": "KeenGamer",
-      "url": "https://www.keengamer.com/articles/features/reportages/furia-beat-navi-3-1-to-win-pgl-major-singapore-2026/"
     }
   ],
   "ranking": {
