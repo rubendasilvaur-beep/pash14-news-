@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
     {
       "date": "2026-12-24",
@@ -14,6 +14,13 @@
       "summary": "A FURIA fechou o ano com 225 mapas disputados nos grandes eventos, mais 25 do que a MOUZ, e bateu o recorde de mapas em LAN numa só época, com 209. Pelo meio, foram quatro títulos em oito semanas.",
       "source": "pley.gg",
       "url": "https://pley.gg/cs2/furia-end-2026-as-no-1-with-the-most-big-event-maps-played/"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Valve troca o nome do molodoy no troféu do Major",
+      "summary": "O troféu de campeão de Singapura já chegou ao jogo, mas o nome do molodoy aparece com o apelido à frente, ao contrário do dos colegas. Foi o próprio KSCERATO quem apontou o erro no X; a Valve ainda não reagiu.",
+      "source": "TalkEsport",
+      "url": "https://www.talkesport.com/news/cs2/furia-cs2-major-trophy-molodoy-name-wrong-valve/"
     },
     {
       "date": "2026-12-20",
@@ -77,13 +84,6 @@
       "summary": "Com a vitória da FURIA na final, a Falcons fica bem lançada para o 12.º lugar do ranking de janeiro, que dá convite para a ESL Pro League 25 e o IEM USA. A lista oficial sai a 4 de janeiro.",
       "source": "pley.gg",
       "url": "https://pley.gg/cs2/furias-major-win-puts-falcons-in-line-for-pro-league-and-iem-usa/"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "FURIA com pontuação máxima no ranking da HLTV",
-      "summary": "Na primeira atualização depois do Major, a FURIA segurou o 1.º lugar do ranking mundial da HLTV com os 1000 pontos possíveis. Seguem-se MOUZ, Spirit, Vitality e NAVI.",
-      "source": "Metaratings",
-      "url": "https://cybersport.metaratings.ru/news/falcons-vyletela-iz-top-10-hltv-a-g2-podnyalas-na-shestoe-mesto-680912/"
     }
   ],
   "ranking": {
