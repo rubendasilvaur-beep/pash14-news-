@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "date": "2026-12-28",
+      "title": "Já faltam só 14 no top 20 da HLTV",
+      "summary": "Com o NiKo revelado no 15.º lugar, o YEKINDAR continua a ser o único da FURIA anunciado. Ou seja, os outros campeões que entrarem na lista vão estar todos entre os 14 melhores do ano. O 14.º é revelado a 29 de dezembro.",
+      "source": "HLTV",
+      "url": "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15"
+    },
     {
       "date": "2026-12-24",
       "title": "YEKINDAR é o 19.º melhor jogador de 2026",
@@ -32,7 +39,7 @@
     {
       "date": "2026-12-20",
       "title": "Top 20 da HLTV arranca a 23 de dezembro",
-      "summary": "A HLTV vai revelar um jogador por dia a partir de dia 23, às 17h, e guarda o pódio para a gala dos HLTV Awards, a 9 de janeiro. Os nomes da FURIA ainda não foram anunciados oficialmente.",
+      "summary": "A HLTV revela um jogador por dia desde o dia 23, às 17h, e guarda o pódio para a gala dos HLTV Awards, a 9 de janeiro.",
       "source": "HLTV",
       "url": "https://www.hltv.org/news/46291/top-20-players-of-2026-introduction"
     },
@@ -42,6 +49,13 @@
       "summary": "Num torneio de póquer, o craque brasileiro aproveitou o título da FURIA no CS2 para picar o Palmeiras, acabado de cair na Taça Intercontinental, lembrando que a FURIA é campeã do mundo e o Palmeiras não.",
       "source": "Metrópoles",
       "url": "https://www.metropoles.com/esportes/neymar-provoca-palmeiras-apos-eliminacao-no-intercontinental-e-exalta-furia"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "KSCERATO entre os EVP do Major",
+      "summary": "A HLTV distinguiu nove jogadores como EVP de Singapura, e o KSCERATO é o único da FURIA na lista. O prémio de MVP já tinha ido para o molodoy, com 1.44 de rating médio.",
+      "source": "esports.ru",
+      "url": "https://esports.ru/counter-strike-2/news/hltv-nazval-devyat-obladatelej-evp-na-pgl-major-singapore-2026/"
     },
     {
       "date": "2026-12-16",
@@ -70,20 +84,6 @@
       "summary": "O capitão passou a ser o jogador com mais clutches ganhos em Majors, 67, e ficou com o maior intervalo de sempre entre dois títulos de Major: 3808 dias desde Colónia 2016. Aos 35 anos, adiou a reforma e conta jogar em 2027.",
       "source": "BeckerXP",
       "url": "https://www.beckerxp.com.br/2026/12/furia-fecha-2026-como-n-1-do-mundo-e.html"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "26 pistolas em 32: a arma secreta do Major",
-      "summary": "A FURIA ganhou 81% das rondas de pistola em Singapura, incluindo 7 de 8 na final. O FalleN dá o mérito ao treinador sidde, que é quem decide essas rondas há meses.",
-      "source": "pley.gg",
-      "url": "https://pley.gg/cs2/furia-won-26-of-32-pistol-rounds-on-the-way-to-the-major-title/"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Título da FURIA dá uma mãozinha à Falcons",
-      "summary": "Com a vitória da FURIA na final, a Falcons fica bem lançada para o 12.º lugar do ranking de janeiro, que dá convite para a ESL Pro League 25 e o IEM USA. A lista oficial sai a 4 de janeiro.",
-      "source": "pley.gg",
-      "url": "https://pley.gg/cs2/furias-major-win-puts-falcons-in-line-for-pro-league-and-iem-usa/"
     }
   ],
   "ranking": {
@@ -100,6 +100,13 @@
       "start": "2027-01-17",
       "end": "2027-01-24",
       "place": "Bucareste, Roménia",
+      "status": "confirmada"
+    },
+    {
+      "name": "PGL Cluj-Napoca 2027",
+      "start": "2027-02-13",
+      "end": "2027-02-21",
+      "place": "Cluj-Napoca, Roménia",
       "status": "confirmada"
     },
     {
@@ -165,7 +172,7 @@
       "opponent": "NAVI",
       "score": "2-1",
       "win": true,
-      "maps": "",
+      "maps": "Ancient 11-13, Inferno 13-10, Mirage 13-2",
       "highlights": ""
     },
     {
@@ -213,6 +220,10 @@
     "kscerato": {
       "stats": [
         {
+          "label": "Major inteiro (16 mapas)",
+          "value": "1.34"
+        },
+        {
           "label": "Final do Major",
           "value": "1.32"
         },
@@ -221,9 +232,9 @@
           "value": "1.71"
         }
       ],
-      "note": "Ratings HLTV no Major de Singapura.",
-      "source": "Dot Esports",
-      "url": "https://dotesports.com/counter-strike/news/furia-win-pgl-cs2-major-singapore-2026"
+      "note": "Ratings HLTV no Major de Singapura, onde foi o 4.º melhor a partir da Stage 3.",
+      "source": "Skin.Club e Dot Esports",
+      "url": "https://community.skin.club/en/news/top-10-players-at-pgl-major-singapore-2026"
     },
     "yuurih": {
       "stats": [
