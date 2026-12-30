@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "date": "2026-12-29",
+      "title": "HeavyGod em 14.º e a FURIA ainda só com um nome",
+      "summary": "O 14.º lugar do top 20 da HLTV foi para o HeavyGod, da G2. Como o YEKINDAR continua a ser o único da FURIA revelado, quem mais entrar da equipa campeã fica no top 13. O 13.º sai a 30 de dezembro.",
+      "source": "HLTV",
+      "url": "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14"
+    },
     {
       "date": "2026-12-28",
       "title": "Já faltam só 14 no top 20 da HLTV",
@@ -77,13 +84,6 @@
       "summary": "Com o título de Singapura, a FURIA subiu ao 1.º lugar do ranking da Valve com 1994 pontos, 95 à frente da MOUZ, que passou para 2.º.",
       "source": "Pichau Arena",
       "url": "https://www.pichauarena.com.br/noticias/furia-raking-valve/"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Dois recordes para o FalleN em Singapura",
-      "summary": "O capitão passou a ser o jogador com mais clutches ganhos em Majors, 67, e ficou com o maior intervalo de sempre entre dois títulos de Major: 3808 dias desde Colónia 2016. Aos 35 anos, adiou a reforma e conta jogar em 2027.",
-      "source": "BeckerXP",
-      "url": "https://www.beckerxp.com.br/2026/12/furia-fecha-2026-como-n-1-do-mundo-e.html"
     }
   ],
   "ranking": {
@@ -111,7 +111,7 @@
     },
     {
       "name": "PGL Łódź 2027",
-      "start": "2027-03-18",
+      "start": "2027-03-20",
       "end": "2027-03-28",
       "place": "Łódź, Polónia",
       "status": "convidada pelo ranking"
