@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
+    {
+      "date": "2026-12-30",
+      "title": "makazze em 13.º: a FURIA fica toda no top 12",
+      "summary": "O 13.º lugar do top 20 da HLTV é do makazze, da NAVI. Com o YEKINDAR ainda como único nome da FURIA revelado, qualquer outro campeão que entre na lista já está garantido entre os 12 melhores de 2026. O 12.º é conhecido a 31 de dezembro.",
+      "source": "HLTV",
+      "url": "https://www.hltv.org/news/46332/top-20-players-of-2026-makazze-13"
+    },
     {
       "date": "2026-12-29",
       "title": "HeavyGod em 14.º e a FURIA ainda só com um nome",
       "summary": "O 14.º lugar do top 20 da HLTV foi para o HeavyGod, da G2. Como o YEKINDAR continua a ser o único da FURIA revelado, quem mais entrar da equipa campeã fica no top 13. O 13.º sai a 30 de dezembro.",
       "source": "HLTV",
       "url": "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "FURIA confirmada na PGL Łódź",
+      "summary": "A FURIA está na lista de participantes da PGL Łódź 2027, na Polónia, de 20 a 28 de março. O Brasil vai ter duas equipas no torneio: além dos campeões do mundo, também lá estará a Legacy.",
+      "source": "DRAFT5",
+      "url": "https://draft5.gg/noticia/furia-sera-o-brasil-na-pgl-lodz-2027"
     },
     {
       "date": "2026-12-28",
@@ -70,20 +84,6 @@
       "summary": "A Valve lançou os stickers de autógrafo de FalleN, KSCERATO, YEKINDAR, molodoy e yuurih, em versão Paper, Holo, Foil e Gold. Estão à venda na Major Shop, e os restantes stickers de Singapura estão com desconto.",
       "source": "CSGOSKINS.GG",
       "url": "https://csgoskins.gg/updates/singapore-2026-champion-stickers"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "2027 arranca em Bucareste, não em Malta",
-      "summary": "A FURIA não vai ao BLAST Bounty: tal como as outras equipas do top 14, escolheu a PGL Bucharest 2027, de 17 a 24 de janeiro, que choca com o torneio da BLAST.",
-      "source": "TalkEsport",
-      "url": "https://www.talkesport.com/news/cs2/blast-bounty-season-1-2027-qualifiers-dates-format/"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "FURIA no topo do ranking da Valve",
-      "summary": "Com o título de Singapura, a FURIA subiu ao 1.º lugar do ranking da Valve com 1994 pontos, 95 à frente da MOUZ, que passou para 2.º.",
-      "source": "Pichau Arena",
-      "url": "https://www.pichauarena.com.br/noticias/furia-raking-valve/"
     }
   ],
   "ranking": {
@@ -114,7 +114,7 @@
       "start": "2027-03-20",
       "end": "2027-03-28",
       "place": "Łódź, Polónia",
-      "status": "convidada pelo ranking"
+      "status": "confirmada"
     },
     {
       "name": "Major de Buenos Aires",
