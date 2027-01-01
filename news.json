@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "date": "2026-12-31",
+      "title": "Spinx em 12.º: os campeões que faltam estão no top 11",
+      "summary": "O 12.º lugar do top 20 da HLTV é do Spinx, da MOUZ, que no ano passado tinha sido 10.º. O YEKINDAR continua a ser o único da FURIA anunciado, por isso qualquer outro campeão que apareça na lista já está entre os 11 melhores de 2026.",
+      "source": "HLTV",
+      "url": "https://www.hltv.org/news/46338/top-20-players-of-2026-spinx-12"
+    },
     {
       "date": "2026-12-30",
       "title": "makazze em 13.º: a FURIA fica toda no top 12",
@@ -28,6 +35,13 @@
       "summary": "Com o NiKo revelado no 15.º lugar, o YEKINDAR continua a ser o único da FURIA anunciado. Ou seja, os outros campeões que entrarem na lista vão estar todos entre os 14 melhores do ano. O 14.º é revelado a 29 de dezembro.",
       "source": "HLTV",
       "url": "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Antigo treinador rende-se ao FalleN",
+      "summary": "O moses, que treinou o FalleN na Liquid, festejou o título de Singapura no podcast In Queue e elogiou a dedicação do capitão, recordando os sacrifícios que lhe viu fazer nesses tempos.",
+      "source": "Dust2 Brasil",
+      "url": "https://www.dust2.com.br/noticias/81355/ex-treinador-celebra-major-de-fallen-e-destaca-sacrificios-do-brasileiro"
     },
     {
       "date": "2026-12-24",
@@ -70,28 +84,14 @@
       "summary": "Num torneio de póquer, o craque brasileiro aproveitou o título da FURIA no CS2 para picar o Palmeiras, acabado de cair na Taça Intercontinental, lembrando que a FURIA é campeã do mundo e o Palmeiras não.",
       "source": "Metrópoles",
       "url": "https://www.metropoles.com/esportes/neymar-provoca-palmeiras-apos-eliminacao-no-intercontinental-e-exalta-furia"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "KSCERATO entre os EVP do Major",
-      "summary": "A HLTV distinguiu nove jogadores como EVP de Singapura, e o KSCERATO é o único da FURIA na lista. O prémio de MVP já tinha ido para o molodoy, com 1.44 de rating médio.",
-      "source": "esports.ru",
-      "url": "https://esports.ru/counter-strike-2/news/hltv-nazval-devyat-obladatelej-evp-na-pgl-major-singapore-2026/"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Já há stickers de autógrafo dos campeões no CS2",
-      "summary": "A Valve lançou os stickers de autógrafo de FalleN, KSCERATO, YEKINDAR, molodoy e yuurih, em versão Paper, Holo, Foil e Gold. Estão à venda na Major Shop, e os restantes stickers de Singapura estão com desconto.",
-      "source": "CSGOSKINS.GG",
-      "url": "https://csgoskins.gg/updates/singapore-2026-champion-stickers"
     }
   ],
   "ranking": {
     "pos": 1,
-    "label": "1.º no ranking ao vivo da Valve",
-    "note": "A FURIA lidera o ranking ao vivo com 1989 pontos, 107 à frente da MOUZ. A próxima lista oficial sai a 4 de janeiro; na de 7 de dezembro estava em 2.º.",
-    "source": "pley.gg",
-    "url": "https://pley.gg/cs2/furia-end-2026-as-no-1-with-the-most-big-event-maps-played/"
+    "label": "1.º no ranking da Valve",
+    "note": "A FURIA entra em 2027 na frente, com 1986 pontos na atualização de 1 de janeiro, 120 à frente da MOUZ. A próxima lista oficial sai a 4 de janeiro.",
+    "source": "HLTV",
+    "url": "https://www.hltv.org/valve-ranking/teams/2027/january/1"
   },
   "next_match": null,
   "events": [
