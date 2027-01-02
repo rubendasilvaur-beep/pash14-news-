@@ -1,12 +1,26 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
+    {
+      "date": "2027-01-01",
+      "title": "b1t em 11.º: só falta o top 10",
+      "summary": "O 11.º lugar do top 20 da HLTV ficou para o b1t, da NAVI, a equipa que a FURIA bateu na final de Singapura. Como o YEKINDAR continua a ser o único campeão revelado, qualquer outro jogador da FURIA que entre na lista já está no top 10 de 2026.",
+      "source": "HLTV",
+      "url": "https://www.hltv.org/news/46341/top-20-players-of-2026-b1t-11"
+    },
     {
       "date": "2026-12-31",
       "title": "Spinx em 12.º: os campeões que faltam estão no top 11",
       "summary": "O 12.º lugar do top 20 da HLTV é do Spinx, da MOUZ, que no ano passado tinha sido 10.º. O YEKINDAR continua a ser o único da FURIA anunciado, por isso qualquer outro campeão que apareça na lista já está entre os 11 melhores de 2026.",
       "source": "HLTV",
       "url": "https://www.hltv.org/news/46338/top-20-players-of-2026-spinx-12"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "FalleN mostra os bastidores do título",
+      "summary": "O capitão lançou um novo FURIA THE DREAM, dedicado à conquista do Major de Singapura, com pormenores e imagens de bastidores da campanha. Boa companhia para a espera até ao próximo jogo.",
+      "source": "DRAFT5",
+      "url": "https://draft5.gg/noticia/fallen-lanca-furia-the-dream-com-detalhes-e-bastidores-da-conquista-do-major"
     },
     {
       "date": "2026-12-30",
@@ -16,11 +30,25 @@
       "url": "https://www.hltv.org/news/46332/top-20-players-of-2026-makazze-13"
     },
     {
+      "date": "2026-12-30",
+      "title": "PGL Bucharest com 16 equipas e três do Brasil",
+      "summary": "A PGL convidou 16 equipas para Bucareste, entre elas a FURIA, a Legacy e a MIBR. A primeira fase é em formato suíço, com três vitórias para chegar aos playoffs, e há um milhão de dólares em prémios.",
+      "source": "Dust2 Brasil",
+      "url": "https://www.dust2.com.br/noticias/81426/pgl-bucharest-tera-melhores-times-do-mundo-veja-lista"
+    },
+    {
       "date": "2026-12-29",
       "title": "HeavyGod em 14.º e a FURIA ainda só com um nome",
       "summary": "O 14.º lugar do top 20 da HLTV foi para o HeavyGod, da G2. Como o YEKINDAR continua a ser o único da FURIA revelado, quem mais entrar da equipa campeã fica no top 13. O 13.º sai a 30 de dezembro.",
       "source": "HLTV",
       "url": "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Pódio da USP é todo da FURIA",
+      "summary": "Ninguém fez mais kills com a USP nos grandes eventos de 2026 do que o molodoy, com 196. Logo atrás vêm o FalleN, com 193, e o YEKINDAR, com 184.",
+      "source": "Dust2 Brasil",
+      "url": "https://www.dust2.com.br/noticias/81405/trio-da-furia-lidera-kills-de-usp-em-2026"
     },
     {
       "date": "2026-12-28",
@@ -37,6 +65,13 @@
       "url": "https://www.hltv.org/news/46326/top-20-players-of-2026-niko-15"
     },
     {
+      "date": "2026-12-27",
+      "title": "YEKINDAR bate o donk nas primeiras kills",
+      "summary": "O YEKINDAR abriu 702 rondas com a primeira kill nos grandes eventos de 2026, mais do que qualquer outro jogador. O donk ficou em segundo, com 625, e o molodoy também entra no top 5, com 583.",
+      "source": "Dust2 Brasil",
+      "url": "https://www.dust2.com.br/noticias/81366/yekindar-superou-donk-em-opening-kills-na-temporada"
+    },
+    {
       "date": "2026-12-26",
       "title": "Antigo treinador rende-se ao FalleN",
       "summary": "O moses, que treinou o FalleN na Liquid, festejou o título de Singapura no podcast In Queue e elogiou a dedicação do capitão, recordando os sacrifícios que lhe viu fazer nesses tempos.",
@@ -49,41 +84,6 @@
       "summary": "O primeiro nome da FURIA no top 20 da HLTV é o YEKINDAR, que surge no 19.º posto. É a terceira vez que o letão entra na lista, que continua a ser revelada um jogador por dia até à gala de 9 de janeiro.",
       "source": "pley.gg",
       "url": "https://pley.gg/cs2/hltv-top-20-players-of-2026-every-name-as-it-is-revealed/"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Ninguém jogou tantos mapas em 2026",
-      "summary": "A FURIA fechou o ano com 225 mapas disputados nos grandes eventos, mais 25 do que a MOUZ, e bateu o recorde de mapas em LAN numa só época, com 209. Pelo meio, foram quatro títulos em oito semanas.",
-      "source": "pley.gg",
-      "url": "https://pley.gg/cs2/furia-end-2026-as-no-1-with-the-most-big-event-maps-played/"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Valve troca o nome do molodoy no troféu do Major",
-      "summary": "O troféu de campeão de Singapura já chegou ao jogo, mas o nome do molodoy aparece com o apelido à frente, ao contrário do dos colegas. Foi o próprio KSCERATO quem apontou o erro no X; a Valve ainda não reagiu.",
-      "source": "TalkEsport",
-      "url": "https://www.talkesport.com/news/cs2/furia-cs2-major-trophy-molodoy-name-wrong-valve/"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Quatro nomes da FURIA nos HLTV Awards",
-      "summary": "O molodoy está nomeado para melhor AWPer, o FalleN para melhor IGL, o KSCERATO para melhor closer e jogada do ano, e o sidde para treinador do ano. Os finalistas saem a 2 de janeiro e os vencedores são conhecidos em Belgrado, a 9 de janeiro.",
-      "source": "pley.gg",
-      "url": "https://pley.gg/cs2/both-major-mvps-up-for-awper-of-the-year-as-hltv-awards-2026-nominees-are-named/"
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Top 20 da HLTV arranca a 23 de dezembro",
-      "summary": "A HLTV revela um jogador por dia desde o dia 23, às 17h, e guarda o pódio para a gala dos HLTV Awards, a 9 de janeiro.",
-      "source": "HLTV",
-      "url": "https://www.hltv.org/news/46291/top-20-players-of-2026-introduction"
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Neymar puxa dos galões da FURIA",
-      "summary": "Num torneio de póquer, o craque brasileiro aproveitou o título da FURIA no CS2 para picar o Palmeiras, acabado de cair na Taça Intercontinental, lembrando que a FURIA é campeã do mundo e o Palmeiras não.",
-      "source": "Metrópoles",
-      "url": "https://www.metropoles.com/esportes/neymar-provoca-palmeiras-apos-eliminacao-no-intercontinental-e-exalta-furia"
     }
   ],
   "ranking": {
